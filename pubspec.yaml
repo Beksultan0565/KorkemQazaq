@@ -1,0 +1,39 @@
+name: korkemqazaq
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State management
+  provider: ^6.1.1
+  
+  # Image picker
+  image_picker: ^1.0.7
+  
+  # Map
+  latlong2: ^0.9.0
+  
+  # HTTP requests (ЖАҢА - баптаулар үшін)
+  http: ^1.1.0
+  
+  # Local storage (ЖАҢА - баптауларды сақтау үшін)
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  test: ^1.26.2
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/images/
